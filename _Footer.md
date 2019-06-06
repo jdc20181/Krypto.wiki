@@ -1,0 +1,1 @@
+Documentation is Licensed under [CC Attribution Non-Commerical International](http://creativecommons.org/licenses/by-nc/4.0/). (c) 2019 BeffsBrowser, and BeffsBrowser Krypto are licensed under MIT. 
