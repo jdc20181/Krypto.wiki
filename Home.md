@@ -1,3 +1,5 @@
+> we are still migrating our docs to the wiki, but for now we have them tucked away in the links below. 
+
 # Documentation Directory
 
 - [Updates](https://github.com/jdc20181/Krypto/blob/master/Docs/Updates.md#updates-guide)
